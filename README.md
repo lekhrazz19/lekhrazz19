@@ -1,160 +1,107 @@
-<div align="center"><pre>
-██╗     ███████╗██╗  ██╗██╗  ██╗██████╗  █████╗ ███████╗███████╗
-██║     ██╔════╝██║ ██╔╝██║  ██║██╔══██╗██╔══██╗╚══███╔╝╚══███╔╝
-██║     █████╗  █████╔╝ ███████║██████╔╝███████║  ███╔╝   ███╔╝
-██║     ██╔══╝  ██╔═██╗ ██╔══██║██╔══██╗██╔══██║ ███╔╝   ███╔╝
-███████╗███████╗██║  ██╗██║  ██║██║  ██║██║  ██║███████╗███████╗
-╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝
+<div align="center">██╗     ███████╗██╗  ██╗██╗  ██╗██████╗  █████╗ ███████╗
+██║     ██╔════╝██║ ██╔╝██║  ██║██╔══██╗██╔══██╗╚══███╔╝
+██║     █████╗  █████╔╝ ███████║██████╔╝███████║  ███╔╝
+██║     ██╔══╝  ██╔═██╗ ██╔══██║██╔══██╗██╔══██║ ███╔╝
+███████╗███████╗██║  ██╗██║  ██║██║  ██║██║  ██║███████╗
+╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
 
-       [ CYBERSECURITY ENGINEERING • AUTOMATION • RESEARCH ]
+       C Y B E R S E C U R I T Y  /  A U T O M A T I O N
+              [ SYSTEM ONLINE : LEKHRAZZ19 ]
+LEKHRAJ SINGH — Security Researcher · Builder · Automation
+GitHub · LinkedIn · Email
 
-                 >>> SYSTEM ACCESS GRANTED <<<
-</pre>LEKHRAJ SINGH / @lekhrazz19
-Breaking systems to understand them. Building systems to secure them.
-
-
-
-INDIA · B.TECH CSE · 2024 — 2028
-</div>[ 01 ] // WHOAMI
-┌──(lekhraj㉿kali)-[~]
-└─$ whoami
-
+INDIA · B.TECH 2024–2028 · CYBERSECURITY / IoT / BLOCKCHAIN
+</div>
+---01 / WHOAMI
+$ whoami
 Lekhraj Singh
-Cybersecurity Enthusiast | Security Researcher | Automation Engineer
 
-┌──(lekhraj㉿kali)-[~]
-└─$ cat about.txt
-I'm Lekhraj Singh, a B.Tech Computer Engineering student specializing in IoT, Cybersecurity & Blockchain Technology.
+$ cat profile.txt
+B.Tech Computer Engineering student focused on cybersecurity,
+security research and practical automation.
 
-I work at the intersection of offensive security, security engineering and AI-powered automation. I enjoy researching vulnerabilities, understanding attack surfaces, building security tools and automating repetitive technical workflows.
-
-Current interests
-- Web Application & API Security
-- Vulnerability Assessment and Penetration Testing
-- Bug Bounty & Security Research
-- Security Operations & Detection Engineering
-- AI Automation & LLM Security
-- Blockchain Security
-[+] Curiosity       : HIGH
-[+] Learning        : CONTINUOUS
-[+] Mindset         : OFFENSIVE + DEFENSIVE
-[+] Mission         : BUILD. BREAK. SECURE.
-[ 02 ] // TECHNICAL ARSENAL
-$ ls -la /root/arsenal/
-CATEGORY	TECHNOLOGIES
-Programming	Python, JavaScript, TypeScript, C, C++, SQL
-Web Development	Flask, React, HTML, CSS, Node.js
-Web Security	OWASP Top 10, VAPT, API Security
-Security Tools	Caido, Burp Suite, Nmap, Nuclei, ffuf
-Reconnaissance	Subfinder, httpx, Naabu, Katana
-SOC & Detection	Splunk, Elastic, Sigma, MITRE ATT&CK
-Automation	n8n, REST APIs, OpenRouter, LLM workflows
-Infrastructure	Linux, Kali Linux, Ubuntu, Docker, Git
+I like understanding how systems break, validating security
+assumptions, and building tools that make security work repeatable.
+Areas I work on and explore
+- Web application and API security
+- Vulnerability research and bug bounty methodology
+- Security monitoring, detection engineering and incident response
+- Python scripting, n8n workflows and API integrations
+- AI-assisted security workflows, blockchain security and LLM security
+02 / TECH STACK
+AREA	TOOLS & TECHNOLOGIES
+Languages	Python, JavaScript, TypeScript, C, C++, SQL
+Development	Flask, FastAPI, React, HTML, CSS
+Web security	OWASP Top 10, VAPT, API security, Caido, Burp Suite
+Recon & testing	Nmap, Nuclei, ffuf, httpx, Subfinder, Naabu, Katana
+Security operations	Splunk, Elastic, Sigma, MITRE ATT&CK
+Automation & AI	n8n, REST APIs, OpenRouter, LLM workflows
+Systems	Linux, Kali Linux, Ubuntu, Docker, Git
 
 
-[ 03 ] // FEATURED OPERATIONS
-╔══════════════════════════════════════════════╗
-║          SELECTED SECURITY PROJECTS          ║
-╚══════════════════════════════════════════════╝
-01. VEYLANCE
-Real-Time Video Integrity & Identity Assurance
+03 / SELECTED PROJECTS
+[01] VEYLANCE
+Real-time video integrity and identity assurance
 
-A computer-vision project exploring face manipulation detection, liveness signals and explainable trust scoring.
+A computer-vision project that analyses live video signals for potential face manipulation and liveness inconsistencies, then combines signals into an explainable trust score.
 
 Python FastAPI React TypeScript OpenCV MediaPipe WebSocket
+[02] PERISCOPE
+Founder-first security exposure intelligence
 
->> ACCESS REPOSITORY
-02. PERISCOPE
-Founder-First Security Exposure Intelligence
-
-A security orchestration platform that runs existing security tools, normalizes findings, correlates vulnerabilities and groups technical signals into prioritized root causes.
+A security orchestration platform that runs existing reconnaissance and vulnerability tools, normalizes their output, correlates related findings and groups them into prioritized root causes.
 
 Python Flask Nuclei httpx Subfinder Naabu Katana OpenRouter
+[03] N8N CVE REPORTS
+Automated vulnerability intelligence
 
->> ACCESS REPOSITORY
-03. N8N CVE REPORTS
-Automated Vulnerability Intelligence
-
-An n8n workflow that collects CVEs, classifies severity, generates AI-assisted security intelligence reports and archives Markdown reports on GitHub.
+An n8n workflow that retrieves recently published CVEs, organizes vulnerability data, generates LLM-assisted Markdown intelligence reports and archives the reports on GitHub.
 
 n8n NVD API OpenRouter JavaScript JSON GitHub API
+[04] SOC-IN-A-BOX
+Security monitoring and incident response lab
 
->> ACCESS REPOSITORY
-04. SOC-IN-A-BOX
-Security Monitoring & Incident Response
-
-A practical SOC lab containing detection rules, threat-hunting queries, attack simulation scripts and incident response playbooks.
+A practical SOC project with detection content, threat-hunting queries, attack simulation, log processing and incident-response playbooks.
 
 Sigma Splunk SPL Elastic Python MITRE ATT&CK Docker
+[05] VULNERABILITY RESEARCH & REPORTING SYSTEM
+A structured vulnerability research lifecycle
 
->> ACCESS REPOSITORY
-05. VULNERABILITY RESEARCH & REPORTING SYSTEM
-Structured Vulnerability Research Lifecycle
-
-A framework covering reconnaissance, threat modelling, vulnerability identification, proof-of-concept documentation, risk assessment and responsible disclosure.
+A framework for reconnaissance, threat modelling, vulnerability identification, proof-of-concept documentation, risk assessment and responsible disclosure.
 
 Python Docker CVSS STRIDE DREAD
+[06] SECURE TODO APP
+Application security by design
 
->> ACCESS REPOSITORY
-06. SECURE TODO APP
-Application Security by Design
-
-A Flask-based task management application demonstrating secure authentication, password hashing, authorization, session management and common web vulnerability mitigations.
+A Flask task-management application demonstrating secure authentication, password hashing, authorization checks, session controls and protections against common web vulnerabilities.
 
 Python Flask SQLite SQLAlchemy OWASP
-
->> ACCESS REPOSITORY
-[ 04 ] // EXPERIENCE & RESEARCH
-┌────────────────────────────────────────────────────┐
-│                 EXPERIENCE LOG                     │
-├────────────────────────────────────────────────────┤
-│                                                    │
-│  AI AUTOMATION INTERN                              │
-│  Bharat AI Vyapari                                 │
-│  Workflow automation · API integrations · LLMs     │
-│                                                    │
-│  CYBERSECURITY INTERN                              │
-│  Cryptonic Area                                    │
-│  OWASP Top 10 · Vulnerability research             │
-│                                                    │
-│  SECURITY RESEARCHER                               │
-│  Bugcrowd                                          │
-│  Bug bounty · Vulnerability discovery              │
-│                                                    │
-└────────────────────────────────────────────────────┘
-[ 05 ] // GITHUB TELEMETRY
-$ ./scan_profile.sh --target lekhrazz19
-<div align="center">
+04 / EXPERIENCE
+ROLE	ORGANIZATION	FOCUS
+AI Automation Intern	Bharat AI Vyapari	Workflow automation, integrations and LLM-assisted processes
+Cybersecurity Intern	Cryptonic Area	Web security, OWASP Top 10 and vulnerability research
+Security Researcher	Bugcrowd	Authorized vulnerability research and responsible reporting
 
 
-</div>[ 06 ] // CURRENT OBJECTIVES
-[ACTIVE MISSIONS]
+05 / CURRENT MISSIONS
+[ACTIVE]
+  > Improve web and API security testing methodology
+  > Build reliable security automation and intelligence workflows
+  > Develop detection engineering and incident response skills
+  > Explore AI / LLM security and blockchain security
+  > Learn through labs, CTFs and hands-on research
 
-[>] Mastering Web Application Security
-[>] Advanced API Security Testing
-[>] Improving Bug Bounty Methodology
-[>] Building Security Automation Workflows
-[>] Exploring AI & LLM Security
-[>] Learning Blockchain Security
-[>] Improving Detection Engineering
-
-[STATUS] LEARNING NEVER STOPS.
-[ 07 ] // ESTABLISH CONNECTION
-<div align="center">╔══════════════════════════════════════════════╗
-║                                              ║
-║             CONNECTION REQUEST               ║
-║                                              ║
-║        OPEN TO COLLABORATION & RESEARCH       ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-
-
-
-
-01000010 01010101 01001001 01001100 01000100
-01000010 01010010 01000101 01000001 01001011
-01010011 01000101 01000011 01010101 01010010 01000101
-BUILD // BREAK // LEARN // SECURE
-
-[ END OF TRANSMISSION ]
+[OPERATING PRINCIPLE]
+  BUILD  //  BREAK  //  LEARN  //  SECURE
+06 / GITHUB ACTIVITY
+- View repositories
+- View contribution activity
+- View profile insights
+07 / CONNECT
+- GitHub: github.com/lekhrazz19
+- LinkedIn: linkedin.com/in/lekhraj-singh
+- Email: singhlekhraj497@gmail.com
+<div align="center">[ CONNECTION CLOSED ]
+Thanks for visiting my corner of the terminal.
+END OF FILE // LEKHRAZZ19
 </div>
