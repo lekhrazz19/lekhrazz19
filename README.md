@@ -1,7 +1,7 @@
 <!-- Profile README | Dark cyber / emerald terminal -->
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080b12,45:102c2a,100:00d6a3&text=LEKHRAJ%20SINGH&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Cybersecurity%20%7C%20Automation%20%7C%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Lekhraj Singh — Cybersecurity, Automation and Builder" /><a href="https://github.com/lekhrazz19"><img src="https://img.shields.io/badge/GitHub-lekhrazz19-111827?style=for-the-badge&logo=github&logoColor=00d6a3" alt="GitHub" /></a>
-<a href="https://linkedin.com/in/lekhraj-singh"><img src="https://img.shields.io/badge/LinkedIn-Lekhraj%20Singh-111827?style=for-the-badge&logo=linkedin&logoColor=00a8ff" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/lekhrazz"><img src="https://img.shields.io/badge/LinkedIn-Lekhraj%20Singh-111827?style=for-the-badge&logo=linkedin&logoColor=00a8ff" alt="LinkedIn" /></a>
 <a href="mailto:singhlekhraj497@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" /></a>
 </div><table>
 <tr>
@@ -118,7 +118,7 @@ GitHub Analytics
 Connect
 <div align="center">
 <a href="https://github.com/lekhrazz19"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=00d6a3" /></a>
-<a href="https://linkedin.com/in/lekhraj-singh"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://linkedin.com/in/lekhrazz"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
 <a href="mailto:singhlekhraj497@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 <br /><br />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d6a3,100:080b12&height=110&section=footer" width="100%" alt="Emerald cyber footer" />
