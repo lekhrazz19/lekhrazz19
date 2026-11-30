@@ -1,100 +1,126 @@
-# lekhrazz19
-
-![Header](https://github-readme-stats.vercel.app/api/pin/?username=lekhrazz19&repo=HACKBIOS2K26-VEYLANCE&theme=dark&border_color=0d1117&text_color=c9d1d9&repo_color=238469&title_color=e8e8e8&text_font=Inter&icon_color=fa fa-github)
-
----
-
-## 👋 Hello, I'm Lekhraj!
-
-A passionate **Software Developer** and **CTF Enthusiast** constantly exploring the boundaries of web security, system design, and creative coding.
-
-📫 How to reach me: **singhlekhraj497@gmail.com**  
-💼 [LinkedIn](https://linkedin.com/in/lekhraj-singh)  
-🐦 [Twitter](https://twitter.com/lekhrazz19)  
-💻 [GitHub](https://github.com/lekhrazz19)
-
----
-
-### 🛠️ Tech Stack & Tools
-
+<!-- Profile README | Dark cyber / emerald terminal -->
 <div align="center">
-
-| Category | Technologies |
-|----------|------------|
-| **Languages** | Python, JavaScript, TypeScript, PHP, Go |
-| **Frameworks** | React, Next.js, Node.js, Express, Django |
-| **Security Tools** | Burp Suite, ZAP, nmap, ffuf, nuclei |
-| **CTF Platforms** | Hack The Box, TryHackMe, Pwnable.tk |
-| **OS** | Linux, Windows, macOS |
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:080b12,45:102c2a,100:00d6a3&text=LEKHRAJ%20SINGH&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Cybersecurity%20%7C%20Automation%20%7C%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Lekhraj Singh — Cybersecurity, Automation and Builder" /><a href="https://github.com/lekhrazz19"><img src="https://img.shields.io/badge/GitHub-lekhrazz19-111827?style=for-the-badge&logo=github&logoColor=00d6a3" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/lekhraj-singh"><img src="https://img.shields.io/badge/LinkedIn-Lekhraj%20Singh-111827?style=for-the-badge&logo=linkedin&logoColor=00a8ff" alt="LinkedIn" /></a>
+<a href="mailto:singhlekhraj497@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" /></a>
+</div><table>
+<tr>
+<td width="34%" valign="top">
 <div align="center">
+<img src="https://github.com/lekhrazz19.png" width="150" alt="Lekhraj Singh GitHub avatar" />
+<h3>LEKHRAJ SINGH</h3>
+<b>Cybersecurity / Automation</b><br />
+India<br />
+<a href="https://github.com/lekhrazz19">GitHub Profile</a>
+</div>Currently focused on
+- Application & API Security
+- Vulnerability Research
+- Security Automation
+- AI-powered workflows
+- Security Engineering
+Core toolkit
+- Python · JavaScript · C/C++
+- Linux · Docker · Git
+- n8n · REST APIs · LLM integrations
+- OWASP · MITRE ATT&CK
+- SIEM · Detection Engineering
+</td>
+<td width="66%" valign="top">About Me
+I'm Lekhraj Singh, a B.Tech Computer Engineering student specializing in IoT, Cybersecurity & Blockchain Technology (2024–2028).
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api/?username=lekhrazz19&theme=dark&show_icons=true&border_color=0d1117&text_color=c9d1d9&hide_window_status=true&count_private=true&include_all_commits=true&line_height=26&title_color=e8e8e8&text_font=Inter&icon_color=fa fa-github&repo_color=238469)
+I enjoy understanding how systems fail, building tools that make security work more effective, and automating repetitive engineering workflows.
 
-</div>
+My work sits at the intersection of:
+- Offensive Security — web application testing, API security, reconnaissance and vulnerability research.
+- Security Engineering — detection logic, incident response, secure application design and security monitoring.
+- AI & Automation — n8n workflows, API integrations and LLM-assisted security intelligence.
+Current direction: building practical security projects, improving my research methodology, and contributing to useful engineering solutions.
+</td>
+</tr>
+</table>Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">VEYLANCE
+Real-time video integrity & identity assurance
 
+A computer-vision project exploring face manipulation detection, liveness signals and explainable trust scoring.
+
+Python FastAPI React TypeScript OpenCV MediaPipe WebSocket
+</td>
+<td width="50%" valign="top">PERISCOPE
+Founder-first security exposure intelligence
+
+Orchestrates security tools, correlates findings into root causes and turns technical exposure into prioritized actions.
+
+Python Flask Nuclei httpx subfinder naabu katana OpenRouter
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">N8N CVE REPORTS
+Automated vulnerability intelligence
+
+An n8n workflow that collects CVEs, classifies severity, uses an LLM to generate structured analysis and archives Markdown reports.
+
+n8n NVD API OpenRouter JavaScript JSON GitHub API
+</td>
+<td width="50%" valign="top">SOC-IN-A-BOX
+Security monitoring & incident response lab
+
+A practical SOC environment with detection content, threat-hunting queries, attack simulation and incident response playbooks.
+
+Sigma Splunk SPL Elastic Python MITRE ATT&CK Docker
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">VULNERABILITY RESEARCH & REPORTING
+Structured vulnerability research lifecycle
+
+Research methodology, threat modelling, PoC documentation, risk assessment and responsible disclosure workflows.
+
+Python Docker CVSS STRIDE DREAD
+</td>
+<td width="50%" valign="top">SECURE TODO APP
+Application security by design
+
+A Flask task application demonstrating secure authentication, password hashing, authorization, session controls and common web vulnerability mitigations.
+
+Python Flask SQLite SQLAlchemy OWASP
+</td>
+</tr>
+</table>Technical Arsenal
+<div align="center">Programming & Development
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,html,css,flask,react,nodejs" alt="Programming and development technologies" />
+
+
+Security, Infrastructure & Automation
+<img src="https://skillicons.dev/icons?i=linux,docker,bash,git,github,postman,sqlite,mysql,redis" alt="Security, infrastructure and automation technologies" /></div>Domain	Tools & Concepts
+Web & API Security	OWASP Top 10, VAPT, Burp Suite, Caido, Nmap, ffuf, Nuclei
+Security Operations	Splunk, Elastic, Sigma, MITRE ATT&CK, incident response
+Automation & AI	n8n, Python, REST APIs, OpenRouter, LLM workflows
+Systems	Linux, Kali Linux, Ubuntu, Docker
+Development	Python, Flask, JavaScript, C/C++, SQL
+
+
+GitHub Analytics
 <div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lekhrazz19&theme=dark&border_color=0d1117&text_color=c9d1d9&title_color=e8e8e9&text_font=Inter&icon_color=fa fa-github&repo_color=238469)
-
-</div>
-
----
-
-### 📅 Contribution Calendar
-
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lekhrazz19&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00d6a3&icon_color=00d6a3&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lekhrazz19&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d6a3&text_color=c9d1d9" alt="Most used languages" />
+<br />
+<img src="https://streak-stats.demolab.com?user=lekhrazz19&theme=dark&hide_border=true&background=0D1117&ring=00D6A3&fire=00D6A3&currStreakLabel=00D6A3" alt="GitHub contribution streak" width="70%" />
+<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lekhrazz19&bg_color=0d1117&color=00d6a3&line=00d6a3&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+</div>What I'm Working Towards
+- Becoming stronger at real-world web, API and application security testing.
+- Building reliable security automation and vulnerability intelligence workflows.
+- Improving detection engineering and incident response skills.
+- Exploring AI security, blockchain security and secure system design.
+- Learning through labs, CTFs, research and hands-on projects.
+Connect
 <div align="center">
-
-![Contribution Calendar](https://github.com/lekhrazz19.png?size=200)
-
+<a href="https://github.com/lekhrazz19"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=00d6a3" /></a>
+<a href="https://linkedin.com/in/lekhraj-singh"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="mailto:singhlekhraj497@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<br /><br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d6a3,100:080b12&height=110&section=footer" width="100%" alt="Emerald cyber footer" />
+<sub>Building. Breaking. Learning. Securing.</sub>
 </div>
-
----
-
-### 🏆 Pinned Repositories
-
-<div align="center">
-
-| Repository | Description | Stars | Forks |
-|------------|-------------|-------|-------|
-| [HACKBIOS2K26-VEYLANCE](https://github.com/lekhrazz19/HACKBIOS2K26-VEYLANCE) | Passive web stream analysis tool with risk scoring - never blocks, records, or transmits video | ⭐ 45 | 🍴 12 |
-| [veylance](https://github.com/lekhrazz19/veylance) | CTF reconnaissance framework for credential harvesting and attack surface mapping | ⭐ 32 | 🍴 8 |
-| [audit-pitch-emails](https://github.com/lekhrazz19/audit-pitch-emails) | AI-powered pitch email security audit and validation toolkit | ⭐ 18 | 🍴 5 |
-
-</div>
-
----
-
-### 📈 Streak Stats
-
-<div align="center">
-
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=lekhrazz19&theme=dark&border_color=0d1117&text_color=c9d1d9)
-
-</div>
-
----
-
-### 🎯 Recent Activity
-
-- **HackBIOS 2K26**: Developed passive web stream analysis tool (VEYLANCE)
-- **CTF Writeups**: Regular contributor to various CTF platforms
-- **Security Research**: Focus on web application security, API security, and cryptography
-- **Open Source**: Maintaining multiple security and devtools repositories
-
----
-
-### 📫 Let's Connect!
-
-I'm always open to discussing security research, career opportunities, or collaborative projects. Feel free to reach out!
-
----
-*Last updated: December 2026*
-
-*This README was generated with ❤️ using [GitSkins Pixel-Studio Template](https://www.gitskins.com/readme-builder?username=lekhrazz19&template=pixel-studio)
